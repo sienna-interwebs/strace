@@ -9,3 +9,8 @@ cmake-build-*/
 *.exe
 *.out
 *.venv
+
+
+# Added by cargo
+
+/target
